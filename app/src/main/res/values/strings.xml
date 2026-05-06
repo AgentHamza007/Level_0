@@ -1,0 +1,3 @@
+<resources>
+    <string name="app_name">Level 0</string>    <!-- Initially Name was thunder, changed it to LevelO, project is still called thunder change here only changes the name that appears with the icon-->>
+</resources>
